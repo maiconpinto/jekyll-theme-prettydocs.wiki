@@ -15,3 +15,15 @@ div#promo-block.promo-block>div.container>div.promo-block-inner>((h3.promo-title
 ```html
 div.doc-wrapper>div.container>((div#doc-header.doc-header.text-center>(h1.doc-title>i.icon.fa.fa-paper-plane{Quick Start})+(div.meta>i.fa.fa-clock-o{Last Update on}))+(div.doc-body>((div.doc-content>div.content-inner>section.doc-section#download-section>(h2.section-title{Download})+(div.section-block))+(div.doc-sidebar.hidden-xs>nav#doc-menu>li>a.scrollto[href=#download-section]{Download}))))
 ```
+
+### content - section
+
+```html
+section#name-section.doc-section>((h2.section-title)+(div.section-block))
+```
+
+### content - nav (li item)
+
+```html
+li>a.scrollto[href=#name-section]
+```
