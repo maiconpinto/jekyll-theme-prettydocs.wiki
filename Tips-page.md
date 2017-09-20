@@ -27,3 +27,15 @@ section#name-section.doc-section>((h2.section-title)+(div.section-block))
 ```html
 li>a.scrollto[href=#name-section]
 ```
+
+### content - faq page
+
+```html
+section.doc-section#name-section>((h2.section-title{General})+(div.section-block>((h3.question>i.fa.fa-question-circle+{ Question})+(div.answer{Answer}))))
+```
+
+### content - faq page - sections itens
+
+```html
+div.section-block>((h3.question>i.fa.fa-question-circle+{ Question})+(div.answer{Answer}))
+```
