@@ -28,7 +28,7 @@ branding: >-
     </h1>
 ```
 
-### brading_title
+### branding_title
 
 The attribute `branding_title` will be use when you want to customize only title of branding section.
 
