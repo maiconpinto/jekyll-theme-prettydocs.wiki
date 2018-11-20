@@ -259,5 +259,5 @@ The '/license' is the default value. But you can change it.
 
 # I want full control about code generated
 
-However, if you want more control about code, and to you do not need change so many attributes on \_config.yml, you will need to create `\_includes/home.html` file and put your code there. This way you have full control about code generated, but in this case, you need more HTML skills.
+However, if you want more control about code, and to you do not need change so many attributes on \_config.yml, you will need to create `_includes/home.html` file and put your code there. This way you have full control about code generated, but in this case, you need more HTML skills.
 
