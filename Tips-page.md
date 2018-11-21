@@ -123,7 +123,7 @@ This section has diference ways to write the code. Every section has own templat
 For example, the `doc-wrapper` section of every page is wrapped with below code:
 
 ```html
-div.doc-wrapper>div.container>(div#doc-header.doc-header.text-center>(h1.doc-title>i.icon.fa.fa-paper-plane+{Quick Start})+(div.meta>i.fa.fa-clock+{Last updated: July 18th, 2018}))+(div.doc-body.row>div.doc-content.col-md-9.col-12.order-1>div.content-inner{#sections})
+div.doc-wrapper>div.container>(div#doc-header.doc-header.text-center>(h1.doc-title>i.icon.fa.fa-paper-plane+{Quick Start})+(div.meta>i.fa.fa-clock+{Last updated: July 18th, 2018}))+(div.doc-body.row>(div.doc-content.col-md-9.col-12.order-1>div.content-inner{#sections})+(div.doc-sidebar.col-md-3.col-12.order-0.d-none.d-md-flex>div#doc-nav.doc-nav>nav#doc-menu.nav.doc-menu.flex-column.sticky{#menus}))
 ```
 
 For who don't use Emmet plugin:
@@ -138,7 +138,7 @@ For who don't use Emmet plugin:
         <div class="doc-body row">
             <div class="doc-content col-md-9 col-12 order-1">
                 <div class="content-inner">
-                    #,
+                    #sections
                 </div>
             </div>
             <div class="doc-sidebar col-md-3 col-12 order-0 d-none d-md-flex">
